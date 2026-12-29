@@ -2,9 +2,9 @@ RuuWin third-party package notices
 Generated from the packages in project.assets.json at publish time.
 The upstream package license files and identifiers are included below.
 
-===== Microsoft.NET.ILLink.Tasks 10.0.12 =====
+===== Microsoft.NET.ILLink.Tasks 10.0.16 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.NET.ILLink.Tasks/10.0.12
+Package: https://www.nuget.org/packages/Microsoft.NET.ILLink.Tasks/10.0.16
 License: MIT
 MIT License
 
@@ -61,9 +61,9 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-===== Microsoft.Windows.AI.MachineLearning 2.1.74 =====
+===== Microsoft.Windows.AI.MachineLearning 2.5.103 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.Windows.AI.MachineLearning/2.1.74
+Package: https://www.nuget.org/packages/Microsoft.Windows.AI.MachineLearning/2.5.103
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 Microsoft Windows ML Runtime
@@ -775,9 +775,9 @@ EULAID:WIN10SDK.RTM.AUG_2018_en-US
 \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
 
 
-===== Microsoft.Windows.SDK.BuildTools.WinApp 0.7.0 =====
+===== Microsoft.Windows.SDK.BuildTools.WinApp 0.9.0 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.Windows.SDK.BuildTools.WinApp/0.7.0
+Package: https://www.nuget.org/packages/Microsoft.Windows.SDK.BuildTools.WinApp/0.9.0
 License: MIT
 MIT License
 
@@ -802,14 +802,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-===== Microsoft.Windows.SDK.BuildTools 10.0.28000.2705 =====
+===== Microsoft.Windows.SDK.BuildTools 10.0.28000.3231 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.Windows.SDK.BuildTools/10.0.28000.2705
+Package: https://www.nuget.org/packages/Microsoft.Windows.SDK.BuildTools/10.0.28000.3231
 License terms: https://aka.ms/WinSDKLicenseURL
 
-===== Microsoft.WindowsAppSDK.AI 2.5.5 =====
+===== Microsoft.WindowsAppSDK.AI 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.AI/2.5.5
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.AI/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
@@ -905,9 +905,9 @@ It also applies even if Microsoft knew or should have known about the possibilit
 
 
 
-===== Microsoft.WindowsAppSDK.Base 2.0.4 =====
+===== Microsoft.WindowsAppSDK.Base 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Base/2.0.4
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Base/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
@@ -1003,9 +1003,9 @@ It also applies even if Microsoft knew or should have known about the possibilit
 
 
 
-===== Microsoft.WindowsAppSDK.DWrite 2.1.0 =====
+===== Microsoft.WindowsAppSDK.DWrite 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.DWrite/2.1.0
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.DWrite/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
@@ -1101,9 +1101,9 @@ It also applies even if Microsoft knew or should have known about the possibilit
 
 
 
-===== Microsoft.WindowsAppSDK.Foundation 2.3.12 =====
+===== Microsoft.WindowsAppSDK.Foundation 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Foundation/2.3.12
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Foundation/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
@@ -1199,9 +1199,9 @@ It also applies even if Microsoft knew or should have known about the possibilit
 
 
 
-===== Microsoft.WindowsAppSDK.InteractiveExperiences 2.1.9 =====
+===== Microsoft.WindowsAppSDK.InteractiveExperiences 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.InteractiveExperiences/2.1.9
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.InteractiveExperiences/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
@@ -1297,11 +1297,11 @@ It also applies even if Microsoft knew or should have known about the possibilit
 
 
 
-===== Microsoft.WindowsAppSDK.ML 2.1.94 =====
+===== Microsoft.WindowsAppSDK.ML 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.ML/2.1.94
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.ML/2.7.2
 License: license.txt
-MICROSOFT SOFTWARE LICENSE TERMS 
+MICROSOFT SOFTWARE LICENSE TERMS
 
 1. MICROSOFT WINDOWS APP SDK
 2. WINDOWS MACHINE LEARNING (ML)
@@ -1313,7 +1313,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
         a) General. Subject to the terms of this agreement, you may install and use any number of copies of the software to develop and test your applications, solely for use on Windows. When building Generative AI applications follow the guidelines in https://learn.microsoft.com/windows/ai/rai.
         b) Included Microsoft Applications. The software may include other Microsoft applications. These license terms apply to those included applications, if any, unless other license terms are provided with the other Microsoft applications.
         c) Microsoft Platforms. The software may include components from Microsoft Windows. These components are governed by separate agreements and their own product support policies, as described in the license terms found in the installation directory for that component or in the “Licenses” folder accompanying the software.
-        d) Third Party Materials. The software may use or include source code, object code, or data available under an open source or open data license (“Open Source Materials”) or a proprietary license from a third party (with Open Source Materials, collectively, “Third Party Materials”) that are licensed under the specific license terms applicable to the Third Party Materials (an “Third Party License Agreement”). To the extent that any Third Party License Agreement requires that the corresponding Third Party Materials be licensed under terms that are different from the terms set forth in this Agreement, then such Third Party Materials are licensed under the terms of that Third Party License Agreement and the other terms and conditions in this Agreement will not apply with respect to those Third Party Materials. You (a) acknowledge that any such Third Party License Agreement is solely between Licensee and the applicable licensor of the Third Party Materials, and (b) will comply with the terms of any such Third Party License Agreement. Without limitation to the foregoing, the licenses referenced on this website (https://learn.microsoft.com/en-us/windows/ai/new-windows-ml/supported-execution-providers) are deemed to be “Third Party Materials.”
+        d) Third Party Materials. The software may use or include source code, object code, or data available under an open source or open data license (“Open Source Materials”) or a proprietary license from a third party (with Open Source Materials, collectively, “Third Party Materials”) that are licensed under the specific license terms applicable to the Third Party Materials (an “Third Party License Agreement”). To the extent that any Third Party License Agreement requires that the corresponding Third Party Materials be licensed under terms that are different from the terms set forth in this Agreement, then such Third Party Materials are licensed under the terms of that Third Party License Agreement and the other terms and conditions in this Agreement will not apply with respect to those Third Party Materials. You (a) acknowledge that any such Third Party License Agreement is solely between Licensee and the applicable licensor of the Third Party Materials, and (b) will comply with the terms of any such Third Party License Agreement. Without limitation to the foregoing, the licenses referenced on these websites (https://learn.microsoft.com/en-us/windows/ai/new-windows-ml/supported-execution-providers and https://aka.ms/winml-licenses) are deemed to be “Third Party Materials.”
     2. DATA.
         a) Data Collection. The software may collect information about you and your use of the software, and send that to Microsoft. Microsoft may use this information to provide services and improve our products and services. You may opt-out of many of these scenarios, but not all, as described in the product documentation. There are also some features in the software that may enable you to collect data from users of your applications. If you use these features to enable data collection in your applications, you must comply with applicable law, including providing appropriate notices to users of your applications. You can learn more about data collection and use in the help documentation and the privacy statement at https://aka.ms/privacy. Your use of the software operates as your consent to these practices.
         b) Processing of Personal Data. To the extent Microsoft is a processor or subprocessor of personal data in connection with the software, Microsoft makes the commitments in the European Union General Data Protection Regulation Terms of the Online Services Terms to all customers effective May 25, 2018, at https://docs.microsoft.com/en-us/legal/gdpr.
@@ -1356,9 +1356,9 @@ This limitation applies to (a) anything related to the software, services, conte
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
 
-===== Microsoft.WindowsAppSDK.Runtime 2.5.1 =====
+===== Microsoft.WindowsAppSDK.Runtime 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Runtime/2.5.1
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Runtime/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
@@ -1454,9 +1454,9 @@ It also applies even if Microsoft knew or should have known about the possibilit
 
 
 
-===== Microsoft.WindowsAppSDK.Search 2.5.5 =====
+===== Microsoft.WindowsAppSDK.Search 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Search/2.5.5
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Search/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
@@ -1552,9 +1552,9 @@ It also applies even if Microsoft knew or should have known about the possibilit
 
 
 
-===== Microsoft.WindowsAppSDK.Widgets 2.0.5 =====
+===== Microsoft.WindowsAppSDK.Widgets 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Widgets/2.0.5
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Widgets/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
@@ -1650,9 +1650,9 @@ It also applies even if Microsoft knew or should have known about the possibilit
 
 
 
-===== Microsoft.WindowsAppSDK.WinUI 2.3.9 =====
+===== Microsoft.WindowsAppSDK.WinUI 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.WinUI/2.3.9
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK.WinUI/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
@@ -1748,9 +1748,9 @@ It also applies even if Microsoft knew or should have known about the possibilit
 
 
 
-===== Microsoft.WindowsAppSDK 2.5.1 =====
+===== Microsoft.WindowsAppSDK 2.7.2 =====
 Copyright: © Microsoft Corporation. All rights reserved.
-Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK/2.5.1
+Package: https://www.nuget.org/packages/Microsoft.WindowsAppSDK/2.7.2
 License: license.txt
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK
