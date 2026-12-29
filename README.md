@@ -22,9 +22,11 @@ The result must match the EXE entry in `SHA256SUMS.txt` and this SHA-256:
 
 The EXE is 96,626,851 bytes. If the hash differs, do not run it. Do not disable Windows security features to run the app.
 
-The exact EXE passed offline Windows 11 Enterprise 24H2 startup and upgrade checks. Physical Bluetooth, keyboard and screen reader behavior, scaling, themes, anonymous browser download and SmartScreen reputation remain unverified. See the [release notes](RELEASE-NOTES.md) for details.
+The exact EXE passed offline Windows 11 Enterprise 24H2 startup and upgrade checks. The dashboard was reviewed in light, dark and high contrast themes and with enlarged text. Physical Bluetooth, screen reader speech, higher display scaling, anonymous browser download and SmartScreen reputation remain unverified. See the [release notes](RELEASE-NOTES.md) for details.
 
 ## Use, update and remove
+
+Press **Tab** to enter the sensor cards. Use the **arrow keys** to move between cards and between the actions menu and **More details**. Press **Tab** again to leave the group.
 
 Use **Add sensor** to find nearby RAWv2 broadcasts. A reading more than 60 seconds old is marked stale. Missing measurements show `—`. Battery percentage is not estimated. If scanning does not start, check Windows Bluetooth, LE adapter support and the sensor's broadcast format, then use **Retry scan**. Closing the app stops scanning.
 
