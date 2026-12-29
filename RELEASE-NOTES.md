@@ -1,15 +1,15 @@
-# RuuWin 0.1.0-preview.2
+# RuuWin 0.1.0-preview.2.1
 
-This experimental Windows 11 x64 preview improves sensor identity handling, Bluetooth recovery and dashboard accessibility.
+Preview 2.1 fixes a Bluetooth startup problem in preview 2. On some PCs, Windows briefly reports that the Bluetooth scan is still starting even when the adapter is on. RuuWin now waits for startup to finish within the existing timeout. Retry and shutdown cancel a pending scan.
 
-- Sensor cards show whether readings are live or stale. Discovery removes inactive entries without deleting saved sensors.
-- Different sensors remain separate when they share a Bluetooth address. Saves are coordinated and damaged settings are preserved before replacement.
-- The dashboard adapts to narrow windows, provides sensor-specific control labels and offers a retry action when Bluetooth is unavailable.
+## Updating
 
-The app reads Ruuvi RAWv2 broadcasts and requires a Bluetooth LE adapter for sensor reception. It stores sensor names, identities and order locally. It does not store reading history or require an account or internet connection.
+Close any running copy of RuuWin before opening the new Windows 11 x64 EXE. Your saved sensors stay in place. The app requires a Bluetooth LE adapter and nearby Ruuvi sensors broadcasting RAWv2. It is self-contained and unsigned. Verify the SHA-256 against the matching checksum file. Windows may show a publisher or reputation warning.
 
-The exact release EXE passed offline startup and upgrade checks on Windows 11 Enterprise 24H2 x64 build 26100.10251. Two same-name sensor cards were also checked at wide and compact window sizes. Tab and arrow keys reached the actions and details on both cards. We checked light, dark and high contrast themes and enlarged text at 150% on a 96 DPI display. Other Windows builds, physical Bluetooth behavior, screen reader speech, higher display scaling, anonymous browser download and SmartScreen reputation remain unverified for this EXE.
+## Validation
 
-The self-contained EXE is unsigned. Windows showed an “Unknown Publisher” warning during a Windows Sandbox test of the browser-downloaded EXE. The app then opened with no further warning observed. Warnings can vary by system. Verify its SHA-256 against the supplied checksum file before running it.
+A local build displayed fresh readings from two previously saved sensors across multiple updates on one Windows PC. Tests cover delayed startup, timeouts and retry. Windows Sandbox was skipped for this patch. Clean installation, sleep and resume, SmartScreen reputation and other hardware configurations remain unverified for this release.
 
-EXE SHA-256: `6C0D254EB7668A22B250FB36EAFE0D0232BA9B6FABC6DF7F7EC31295DDE35F98`
+EXE SHA-256
+
+    1C26B2A9F83130045C884C1ED2AECAD09F3A7568B1AE1A96A5A6711AAF1AC97E

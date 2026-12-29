@@ -2,27 +2,27 @@
 
 RuuWin displays nearby Ruuvi RAWv2 sensor readings on Windows 11 x64. A Bluetooth LE adapter is needed for sensor reception. Pairing and internet access are not required.
 
-## Preview 2
+## Preview 2.1
 
-[Release notes and all assets](https://github.com/Ramshie/RuuWin-downloads/releases/tag/v0.1.0-preview.2) · [Windows x64 EXE](https://github.com/Ramshie/RuuWin-downloads/releases/download/v0.1.0-preview.2/RuuWin-0.1.0-preview.2-win-x64.exe) · [SHA-256 checksums](https://github.com/Ramshie/RuuWin-downloads/releases/download/v0.1.0-preview.2/SHA256SUMS.txt)
+[Release notes and all assets](https://github.com/Ramshie/RuuWin-downloads/releases/tag/v0.1.0-preview.2.1) · [Windows x64 EXE](https://github.com/Ramshie/RuuWin-downloads/releases/download/v0.1.0-preview.2.1/RuuWin-0.1.0-preview.2.1-win-x64.exe) · [SHA-256 checksums](https://github.com/Ramshie/RuuWin-downloads/releases/download/v0.1.0-preview.2.1/SHA256SUMS.txt)
 
-The preview 2 assets include `RuuWin-0.1.0-preview.2-win-x64.exe`, `SHA256SUMS.txt`, the MIT license and third-party notices. The EXE is self-contained and unsigned. Windows showed an “Unknown Publisher” warning during a Windows Sandbox test of the browser-downloaded EXE. The app then opened with no further warning observed. Warnings can vary by system.
+Preview 2.1 fixes a problem that could prevent Bluetooth scanning even when Bluetooth was on. Close the previous version before launching the new EXE. The app is self-contained and unsigned. Windows may show a publisher or reputation warning.
 
 Download the EXE and checksum file to the same folder and check the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\RuuWin-0.1.0-preview.2-win-x64.exe -Algorithm SHA256
+Get-FileHash .\RuuWin-0.1.0-preview.2.1-win-x64.exe -Algorithm SHA256
 ```
 
 The result must match the EXE entry in `SHA256SUMS.txt` and this SHA-256:
 
 ```text
-6C0D254EB7668A22B250FB36EAFE0D0232BA9B6FABC6DF7F7EC31295DDE35F98
+1C26B2A9F83130045C884C1ED2AECAD09F3A7568B1AE1A96A5A6711AAF1AC97E
 ```
 
-The EXE is 96,626,851 bytes. If the hash differs, do not run it. Do not disable Windows security features to run the app.
+The EXE is 96,627,063 bytes. If the hash differs, do not run it. Do not disable Windows security features to run the app.
 
-The exact EXE passed offline Windows 11 Enterprise 24H2 startup and upgrade checks. The dashboard was reviewed in light, dark and high contrast themes and with enlarged text. Physical Bluetooth, screen reader speech, higher display scaling, anonymous browser download and SmartScreen reputation remain unverified. See the [release notes](RELEASE-NOTES.md) for details.
+A local build received live updates from two saved sensors. See the [release notes](RELEASE-NOTES.md) for the scope of testing.
 
 ## Use, update and remove
 
